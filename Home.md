@@ -1,1 +1,1 @@
-Welcome to the WikiGame wiki!
+Welcome to the MoneyOnTheTable wiki!
